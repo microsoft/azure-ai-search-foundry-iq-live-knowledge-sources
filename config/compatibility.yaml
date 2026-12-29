@@ -151,9 +151,9 @@ api_contracts:
 
 dependencies:
   requirements-liveks.txt:
-    - PyYAML==6.0.3
+    - PyYAML==6.0.4
   requirements-docs.txt:
-    - mkdocs-material==9.8.0
+    - mkdocs-material==9.8.2
 
 independent_mcp_consumer:
   entrypoint: samples/python/knowledge_base_mcp_consumer.py
